@@ -1,23 +1,212 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>RICHAI</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RICHAI | AI, Agents & Automation</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #172033;
+            background: #f7f8fc;
+        }
+
+        nav {
+            background: #ffffff;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .nav-links a {
+            margin-left: 25px;
+            color: #172033;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        .hero {
+            padding: 100px 8% 80px;
+            max-width: 1050px;
+        }
+
+        .eyebrow {
+            color: #6750a4;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 13px;
+        }
+
+        h1 {
+            font-size: clamp(48px, 8vw, 88px);
+            margin: 15px 0;
+            line-height: 1;
+        }
+
+        .hero p {
+            max-width: 700px;
+            font-size: 22px;
+            line-height: 1.6;
+            color: #4b5563;
+        }
+
+        .section {
+            padding: 40px 8% 100px;
+        }
+
+        .section h2 {
+            font-size: 34px;
+            margin-bottom: 30px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .card {
+            background: white;
+            padding: 35px;
+            border-radius: 16px;
+            border: 1px solid #e5e7eb;
+            text-decoration: none;
+            color: inherit;
+            min-height: 210px;
+            transition: transform .2s, box-shadow .2s;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 35px rgba(0,0,0,.08);
+        }
+
+        .card-number {
+            font-size: 13px;
+            font-weight: bold;
+            color: #6750a4;
+        }
+
+        .card h3 {
+            font-size: 25px;
+            margin: 20px 0 10px;
+        }
+
+        .card p {
+            line-height: 1.6;
+            color: #6b7280;
+        }
+
+        footer {
+            padding: 30px 8%;
+            border-top: 1px solid #e5e7eb;
+            color: #6b7280;
+            background: white;
+        }
+
+        @media (max-width: 700px) {
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .hero {
+                padding-top: 70px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-<h1>RICHAI</h1>
+<nav>
+    <div class="logo">RICHAI</div>
 
-<p>AI agents, Copilot, automation and things I learn by building them.</p>
+    <div class="nav-links">
+        <a href="#blog">Blog</a>
+        <a href="#repos">Repositories</a>
+        <a href="#speaking">Speaking</a>
+        <a href="#deepcuts">Deep Cuts</a>
+    </div>
+</nav>
 
-<h2>Explore</h2>
+<section class="hero">
+    <div class="eyebrow">AI • Agents • Automation</div>
 
-<ul>
-    <li>My Blog Articles</li>
-    <li>My Important Repositories</li>
-    <li>My Speaker Sessions</li>
-    <li>Copilot Deep Cuts</li>
-</ul>
+    <h1>RICHAI</h1>
+
+    <p>
+        Exploring AI agents, Copilot and intelligent automation through
+        things I build, break, learn and share.
+    </p>
+</section>
+
+<section class="section">
+    <h2>Explore</h2>
+
+    <div class="cards">
+
+        <a class="card" id="blog" href="#">
+            <div class="card-number">01 / WRITING</div>
+            <h3>Blog Articles</h3>
+            <p>
+                Long-form explorations of Microsoft AI, agents,
+                governance, architecture and intelligent automation.
+            </p>
+        </a>
+
+        <a class="card" id="repos" href="#">
+            <div class="card-number">02 / BUILD</div>
+            <h3>Repositories</h3>
+            <p>
+                Selected projects, experiments, sample implementations
+                and resources from things I've built.
+            </p>
+        </a>
+
+        <a class="card" id="speaking" href="#">
+            <div class="card-number">03 / SPEAKING</div>
+            <h3>Speaker Sessions</h3>
+            <p>
+                Conference sessions, presentations, architecture
+                diagrams and supporting resources.
+            </p>
+        </a>
+
+        <a class="card" id="deepcuts" href="#">
+            <div class="card-number">04 / DEEP CUTS</div>
+            <h3>Copilot Deep Cuts</h3>
+            <p>
+                Small discoveries, strange behaviours, useful patterns
+                and lessons from going deeper with Copilot Studio.
+            </p>
+        </a>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 RICHAI
+</footer>
 
 </body>
 </html>
