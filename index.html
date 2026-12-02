@@ -65,40 +65,79 @@ nav {
 /* HERO */
 
 .hero {
+    min-height: 470px;
     padding: 42px 4.5% 35px;
-    max-width: 1250px;
+    display: grid;
+    grid-template-columns: 48% 52%;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
 }
 
-.kicker {
-    display: inline-block;
-    background: var(--sage);
-    padding: 9px 15px;
-    font-size: 13px;
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 {
+    margin: 22px 0 14px;
+    font-size: clamp(58px, 7vw, 105px);
+    line-height: .92;
+    letter-spacing: -4px;
     font-weight: 900;
-    letter-spacing: 2px;
-    transform: rotate(-1deg);
-}
-
-h1 {
-    margin: 18px 0 6px;
-    font-size: clamp(68px, 13vw, 170px);
-    line-height: .82;
-    letter-spacing: -7px;
-}
-
-.name {
-    font-family: Georgia, serif;
-    font-style: italic;
-    font-size: 27px;
-    margin: 35px 0 14px;
 }
 
 .hero-copy {
-    max-width: 750px;
-    font-size: 22px;
-    line-height: 1.55;
+    max-width: 650px;
+    font-size: 19px;
+    line-height: 1.5;
+    margin: 0;
 }
 
+.hero-image {
+    height: 440px;
+    overflow: hidden;
+    position: relative;
+    margin-left: -30px;
+
+    /*
+       This makes the photograph dissolve into
+       the cream canvas on the left.
+    */
+    -webkit-mask-image:
+        linear-gradient(
+            to right,
+            transparent 0%,
+            rgba(0,0,0,.25) 12%,
+            black 35%,
+            black 100%
+        );
+
+    mask-image:
+        linear-gradient(
+            to right,
+            transparent 0%,
+            rgba(0,0,0,.25) 12%,
+            black 35%,
+            black 100%
+        );
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    /*
+       Keeps the flowers lower in the frame
+       while retaining the photograph's
+       beautiful negative space.
+    */
+    object-position: center 63%;
+
+    opacity: .88;
+}
+    
 /* SECTION TITLE */
 
 .section-title {
@@ -275,8 +314,37 @@ footer {
     }
 
     .hero {
-        padding-top: 60px;
-    }
+    min-height: auto;
+    padding: 38px 5% 30px;
+    grid-template-columns: 1fr;
+}
+
+.hero h1 {
+    font-size: 58px;
+    letter-spacing: -3px;
+}
+
+.hero-image {
+    height: 280px;
+    width: 100%;
+    margin: 25px 0 0;
+    
+    -webkit-mask-image:
+        linear-gradient(
+            to bottom,
+            transparent 0%,
+            black 25%,
+            black 100%
+        );
+
+    mask-image:
+        linear-gradient(
+            to bottom,
+            transparent 0%,
+            black 25%,
+            black 100%
+        );
+}
 
     h1 {
         letter-spacing: -4px;
@@ -331,16 +399,22 @@ footer {
 
 <header class="hero">
 
-<div class="kicker">AI • AGENTS • AUTOMATION</div>
+    <div class="hero-content">
 
-<h1>RICHAI</h1>
+        <div class="kicker">AI • AGENTS • AUTOMATION</div>
 
-<div class="name">Richa Pandit</div>
+        <h1>Richa Pandit</h1>
 
-<p class="hero-copy">
-Building, breaking and exploring AI agents, Copilot and
-intelligent automation. Sharing what I learn along the way.
-</p>
+        <p class="hero-copy">
+            Building, breaking and exploring AI agents, Copilot and
+            intelligent automation. Sharing what I learn along the way.
+        </p>
+
+    </div>
+
+    <div class="hero-image">
+        <img src="/hero-flowers.jpg" alt="Pink flowers arranged in a glass vase">
+    </div>
 
 </header>
 
