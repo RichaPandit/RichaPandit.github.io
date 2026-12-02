@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Blog | RICHAI</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #172033;
+            background: #f7f8fc;
+        }
+
+        nav {
+            background: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-decoration: none;
+            color: #172033;
+        }
+
+        .nav-links a {
+            margin-left: 25px;
+            color: #172033;
+            text-decoration: none;
+        }
+
+        main {
+            max-width: 1200px;
+            margin: auto;
+            padding: 80px 8%;
+        }
+
+        .eyebrow {
+            color: #6750a4;
+            font-weight: bold;
+            letter-spacing: 2px;
+            font-size: 13px;
+        }
+
+        h1 {
+            font-size: 56px;
+            margin: 15px 0;
+        }
+
+        .intro {
+            max-width: 700px;
+            font-size: 20px;
+            line-height: 1.6;
+            color: #4b5563;
+        }
+
+        .articles {
+            margin-top: 60px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+        }
+
+        .article {
+            background: white;
+            padding: 30px;
+            border: 1px solid #e5e7eb;
+            border-radius: 16px;
+        }
+
+        .article h2 {
+            margin-top: 10px;
+        }
+
+        .tag {
+            color: #6750a4;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        @media (max-width: 700px) {
+            .articles {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-links {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <a class="logo" href="/">RICHAI</a>
+
+    <div class="nav-links">
+        <a href="/blog/">Blog</a>
+        <a href="/repositories/">Repositories</a>
+        <a href="/speaking/">Speaking</a>
+        <a href="/deep-cuts/">Deep Cuts</a>
+    </div>
+</nav>
+
+<main>
+
+    <div class="eyebrow">WRITING</div>
+
+    <h1>Blog Articles</h1>
+
+    <p class="intro">
+        Longer explorations of AI agents, Microsoft Copilot,
+        architecture, governance and intelligent automation,
+        based on things I've actually built and tested.
+    </p>
+
+    <section class="articles">
+
+        <article class="article">
+            <div class="tag">MICROSOFT AGENT 365</div>
+            <h2>Articles coming soon</h2>
+            <p>
+                My writing on agent identity, access, governance,
+                runtime controls and enterprise AI.
+            </p>
+        </article>
+
+    </section>
+
+</main>
+
+</body>
+</html>
