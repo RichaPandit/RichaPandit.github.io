@@ -1,211 +1,497 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>RICHAI | AI, Agents & Automation</title>
+<title>RICHAI | AI, Agents & Automation</title>
 
-    <style>
-        * {
-            box-sizing: border-box;
-        }
+<style>
 
-        body {
-            margin: 0;
-            font-family: Arial, Helvetica, sans-serif;
-            color: #172033;
-            background: #f7f8fc;
-        }
+:root {
+    --cream: #ECE5DC;
+    --paper: #F6F0E8;
+    --sage: #9BB5AD;
+    --coral: #E89B8C;
+    --charcoal: #3A3A3A;
+}
 
-        nav {
-            background: #ffffff;
-            padding: 22px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            border-bottom: 1px solid #e5e7eb;
-        }
+* {
+    box-sizing: border-box;
+}
 
-        .logo {
-            font-size: 26px;
-            font-weight: 800;
-            letter-spacing: 2px;
-        }
+html {
+    scroll-behavior: smooth;
+}
 
-        .nav-links a {
-            margin-left: 25px;
-            color: #172033;
-            text-decoration: none;
-            font-size: 15px;
-        }
+body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--charcoal);
+    font-family: Arial, Helvetica, sans-serif;
+}
 
-        .hero {
-            padding: 100px 8% 80px;
-            max-width: 1050px;
-        }
+/* NAVIGATION */
 
-        .eyebrow {
-            color: #6750a4;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            font-size: 13px;
-        }
+nav {
+    padding: 22px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--charcoal);
+}
 
-        h1 {
-            font-size: clamp(48px, 8vw, 88px);
-            margin: 15px 0;
-            line-height: 1;
-        }
+.logo {
+    font-size: 26px;
+    font-weight: 900;
+    letter-spacing: 4px;
+    text-decoration: none;
+    color: var(--charcoal);
+}
 
-        .hero p {
-            max-width: 700px;
-            font-size: 22px;
-            line-height: 1.6;
-            color: #4b5563;
-        }
+.nav-links {
+    display: flex;
+    gap: 28px;
+}
 
-        .section {
-            padding: 40px 8% 100px;
-        }
+.nav-links a {
+    color: var(--charcoal);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
 
-        .section h2 {
-            font-size: 34px;
-            margin-bottom: 30px;
-        }
+/* HERO */
 
-        .cards {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 22px;
-        }
+.hero {
+    padding: 90px 6% 80px;
+    max-width: 1250px;
+}
 
-        .card {
-            background: white;
-            padding: 35px;
-            border-radius: 16px;
-            border: 1px solid #e5e7eb;
-            text-decoration: none;
-            color: inherit;
-            min-height: 210px;
-            transition: transform .2s, box-shadow .2s;
-        }
+.kicker {
+    display: inline-block;
+    background: var(--sage);
+    padding: 9px 15px;
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    transform: rotate(-1deg);
+}
 
-        .card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 12px 35px rgba(0,0,0,.08);
-        }
+h1 {
+    margin: 30px 0 10px;
+    font-size: clamp(75px, 13vw, 170px);
+    line-height: .82;
+    letter-spacing: -7px;
+}
 
-        .card-number {
-            font-size: 13px;
-            font-weight: bold;
-            color: #6750a4;
-        }
+.name {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 27px;
+    margin: 35px 0 14px;
+}
 
-        .card h3 {
-            font-size: 25px;
-            margin: 20px 0 10px;
-        }
+.hero-copy {
+    max-width: 750px;
+    font-size: 22px;
+    line-height: 1.55;
+}
 
-        .card p {
-            line-height: 1.6;
-            color: #6b7280;
-        }
+/* SECTION TITLE */
 
-        footer {
-            padding: 30px 8%;
-            border-top: 1px solid #e5e7eb;
-            color: #6b7280;
-            background: white;
-        }
+.section-title {
+    display: inline-block;
+    margin-bottom: 45px;
+    padding: 12px 20px;
+    background: var(--coral);
+    font-size: 25px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    transform: rotate(-1deg);
+}
 
-        @media (max-width: 700px) {
-            .cards {
-                grid-template-columns: 1fr;
-            }
+/* EVENTS */
 
-            .nav-links {
-                display: none;
-            }
+.events {
+    padding: 70px 6% 90px;
+    border-top: 2px solid var(--charcoal);
+}
 
-            .hero {
-                padding-top: 70px;
-            }
-        }
-    </style>
+.event {
+    display: grid;
+    grid-template-columns: 180px 1fr 170px;
+    gap: 35px;
+    align-items: center;
+    padding: 34px 0;
+    border-bottom: 1px solid var(--charcoal);
+}
+
+.event-date {
+    font-size: 17px;
+    font-weight: 900;
+    line-height: 1.5;
+}
+
+.event h3 {
+    margin: 0 0 10px;
+    font-size: clamp(26px, 4vw, 42px);
+}
+
+.event-meta {
+    font-size: 17px;
+}
+
+.event-label {
+    background: var(--sage);
+    padding: 10px 14px;
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.event-button {
+    display: inline-block;
+    text-decoration: none;
+    color: var(--charcoal);
+    border: 2px solid var(--charcoal);
+    padding: 15px 18px;
+    text-align: center;
+    font-weight: 900;
+    font-size: 13px;
+}
+
+.event-button:hover {
+    background: var(--charcoal);
+    color: var(--cream);
+}
+
+/* EXPLORE */
+
+.explore {
+    padding: 80px 6% 100px;
+    background: var(--paper);
+    border-top: 2px solid var(--charcoal);
+}
+
+.explore .section-title {
+    background: var(--sage);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    border-top: 2px solid var(--charcoal);
+    border-left: 2px solid var(--charcoal);
+}
+
+.explore-card {
+    min-height: 270px;
+    padding: 38px;
+    border-right: 2px solid var(--charcoal);
+    border-bottom: 2px solid var(--charcoal);
+    text-decoration: none;
+    color: var(--charcoal);
+    position: relative;
+}
+
+.explore-card:nth-child(1),
+.explore-card:nth-child(4) {
+    background: var(--sage);
+}
+
+.explore-card:nth-child(2),
+.explore-card:nth-child(3) {
+    background: var(--coral);
+}
+
+.card-number {
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.explore-card h3 {
+    font-size: clamp(30px, 4vw, 48px);
+    margin: 55px 0 12px;
+}
+
+.explore-card p {
+    max-width: 470px;
+    line-height: 1.5;
+    font-size: 16px;
+}
+
+.arrow {
+    position: absolute;
+    top: 35px;
+    right: 35px;
+    font-size: 30px;
+}
+
+/* ABOUT */
+
+.about {
+    padding: 100px 6%;
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 80px;
+    border-top: 2px solid var(--charcoal);
+}
+
+.about h2 {
+    margin: 0;
+    font-size: clamp(45px,7vw,90px);
+    line-height: .9;
+}
+
+.about-copy {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    line-height: 1.65;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 30px 6%;
+    background: var(--charcoal);
+    color: var(--cream);
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+/* MOBILE */
+
+@media(max-width: 750px) {
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        padding-top: 60px;
+    }
+
+    h1 {
+        letter-spacing: -4px;
+    }
+
+    .event {
+        grid-template-columns: 1fr;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+}
+
+</style>
 </head>
+
 
 <body>
 
-<nav>
-    <div class="logo">RICHAI</div>
+<!-- NAVIGATION -->
 
-    <div class="nav-links">
-        <a href="/blog/">Blog</a>
-        <a href="#repos">Repositories</a>
-        <a href="#speaking">Speaking</a>
-        <a href="#deepcuts">Deep Cuts</a>
-    </div>
+<nav>
+
+<a href="/" class="logo">RICHAI</a>
+
+<div class="nav-links">
+    <a href="/">HOME</a>
+    <a href="#events">EVENTS</a>
+    <a href="/blog/">BLOG</a>
+    <a href="/repositories/">REPOS</a>
+    <a href="/speaking/">SPEAKING</a>
+    <a href="/deep-cuts/">DEEP CUTS</a>
+    <a href="#about">ABOUT</a>
+</div>
+
 </nav>
 
-<section class="hero">
-    <div class="eyebrow">AI • Agents • Automation</div>
 
-    <h1>RICHAI</h1>
+<!-- HERO -->
 
-    <p>
-        Exploring AI agents, Copilot and intelligent automation through
-        things I build, break, learn and share.
-    </p>
+<header class="hero">
+
+<div class="kicker">AI • AGENTS • AUTOMATION</div>
+
+<h1>RICHAI</h1>
+
+<div class="name">Richa Pandit</div>
+
+<p class="hero-copy">
+Building, breaking and exploring AI agents, Copilot and
+intelligent automation. Sharing what I learn along the way.
+</p>
+
+</header>
+
+
+<!-- UPCOMING EVENTS -->
+
+<section class="events" id="events">
+
+<div class="section-title">WHERE I'LL BE</div>
+
+
+<div class="event">
+
+<div class="event-date">
+2026<br>
+PARIS
+</div>
+
+<div>
+
+<div class="event-label">UPCOMING</div>
+
+<h3>Power Platform French Summit</h3>
+
+<div class="event-meta">
+🇫🇷 Paris, France
+</div>
+
+</div>
+
+<div>
+<a href="#" class="event-button">
+SESSION DETAILS ↗
+</a>
+</div>
+
+</div>
+
+
+<!-- ADD FUTURE EVENT HERE -->
+
+
 </section>
 
-<section class="section">
-    <h2>Explore</h2>
 
-    <div class="cards">
+<!-- EXPLORE -->
 
-        <a class="card" id="blog" href="/blog/">
-            <div class="card-number">01 / WRITING</div>
-            <h3>Blog Articles</h3>
-            <p>
-                Long-form explorations of Microsoft AI, agents,
-                governance, architecture and intelligent automation.
-            </p>
-        </a>
+<section class="explore">
 
-        <a class="card" id="repos" href="#">
-            <div class="card-number">02 / BUILD</div>
-            <h3>Repositories</h3>
-            <p>
-                Selected projects, experiments, sample implementations
-                and resources from things I've built.
-            </p>
-        </a>
+<div class="section-title">EXPLORE RICHAI</div>
 
-        <a class="card" id="speaking" href="#">
-            <div class="card-number">03 / SPEAKING</div>
-            <h3>Speaker Sessions</h3>
-            <p>
-                Conference sessions, presentations, architecture
-                diagrams and supporting resources.
-            </p>
-        </a>
+<div class="grid">
 
-        <a class="card" id="deepcuts" href="#">
-            <div class="card-number">04 / DEEP CUTS</div>
-            <h3>Copilot Deep Cuts</h3>
-            <p>
-                Small discoveries, strange behaviours, useful patterns
-                and lessons from going deeper with Copilot Studio.
-            </p>
-        </a>
+<a class="explore-card" href="/blog/">
 
-    </div>
+<span class="card-number">01 / WRITING</span>
+<span class="arrow">↗</span>
+
+<h3>Blog Articles</h3>
+
+<p>
+Long-form explorations of agents, AI architecture,
+governance and intelligent automation.
+</p>
+
+</a>
+
+
+<a class="explore-card" href="/repositories/">
+
+<span class="card-number">02 / BUILD</span>
+<span class="arrow">↗</span>
+
+<h3>Repositories</h3>
+
+<p>
+Projects, demos, experiments and reusable resources
+from things I've built.
+</p>
+
+</a>
+
+
+<a class="explore-card" href="/speaking/">
+
+<span class="card-number">03 / ON STAGE</span>
+<span class="arrow">↗</span>
+
+<h3>Speaker Sessions</h3>
+
+<p>
+Conference talks, presentation decks, demos,
+architecture and session resources.
+</p>
+
+</a>
+
+
+<a class="explore-card" href="/deep-cuts/">
+
+<span class="card-number">04 / GOING DEEPER</span>
+<span class="arrow">↗</span>
+
+<h3>Copilot Deep Cuts</h3>
+
+<p>
+Experiments, strange behaviours, useful patterns and
+the lessons hiding below the obvious Copilot features.
+</p>
+
+</a>
+
+</div>
+
 </section>
+
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+<div>
+
+<div class="kicker">HELLO.</div>
+
+<h2>I'm Richa.</h2>
+
+</div>
+
+<div class="about-copy">
+
+I build and explore intelligent automation and AI agent
+solutions, then write about what actually happens when
+the architecture meets the real world.
+
+<br><br>
+
+RICHAI is where I collect the things I learn, build,
+present and occasionally break along the way.
+
+</div>
+
+</section>
+
 
 <footer>
-    © 2026 RICHAI
+
+<span>© 2026 RICHAI</span>
+
+<span>AI • AGENTS • AUTOMATION</span>
+
 </footer>
 
 </body>
