@@ -6,8 +6,226 @@
   <meta name="description" content="Copilot Studio Deep Cuts: seven practical visual explorations by Richa Pandit.">
   <title>Copilot Studio Deep Cuts | RICHAI</title>
   <style>
-    :root{color-scheme:light;--cream:#f8f4ed;--paper:#fffdf9;--ink:#303b35;--sage:#788b79;--coral:#b96f5d;--line:#deded4}
-    *{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}a{color:inherit}header{border-bottom:1px solid var(--line);background:var(--paper)}.nav{max-width:1180px;margin:auto;padding:22px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px}.brand{font:700 22px Arial,sans-serif;letter-spacing:.1em;text-decoration:none}.back{font:14px Arial,sans-serif;text-decoration:none}.back:hover{color:var(--coral)}main{max-width:1180px;margin:auto;padding:68px 24px 90px}.eyebrow{font:700 12px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--coral)}h1{font-size:clamp(40px,6vw,72px);line-height:1.07;font-weight:400;margin:18px 0}.intro{font:18px/1.7 Arial,sans-serif;max-width:680px;color:#56635b;margin-bottom:52px}.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.card{background:var(--paper);border:1px solid var(--line);border-radius:6px;overflow:hidden;box-shadow:0 8px 25px #303b3509}.card a{display:block;text-decoration:none}.card img{display:block;width:100%;height:310px;object-fit:contain;background:#f0ede7;padding:12px}.caption{padding:18px 20px 22px}.number{font:700 11px Arial,sans-serif;letter-spacing:.15em;color:var(--coral)}h2{font-size:21px;font-weight:400;margin:8px 0 0}.hint{font:13px Arial,sans-serif;color:#66756b;margin-top:8px}.card:hover{border-color:var(--sage);transform:translateY(-2px);transition:.2s}footer{border-top:1px solid var(--line);padding:26px 24px;text-align:center;font:13px Arial,sans-serif;color:#66756b}dialog{border:0;border-radius:8px;padding:12px;background:var(--paper);max-width:min(96vw,1100px);max-height:94vh}dialog::backdrop{background:#17221bdc}dialog img{display:block;max-width:100%;max-height:82vh;object-fit:contain;margin:auto}.close{display:block;margin:0 0 10px auto;border:1px solid var(--line);background:var(--cream);padding:9px 15px;cursor:pointer;border-radius:4px;font:14px Arial,sans-serif}@media(max-width:850px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){main{padding-top:44px}.gallery{grid-template-columns:1fr}.card img{height:auto;max-height:480px}.nav{padding:18px}}
+  :root {
+  --cream: #ECE5DC;
+  --paper: #F6F0E8;
+  --sage: #9BB5AD;
+  --coral: #E89B8C;
+  --charcoal: #3A3A3A;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--charcoal);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  color: inherit;
+}
+
+/* NAVIGATION */
+header {
+  background: var(--cream);
+  border-bottom: 2px solid var(--charcoal);
+}
+
+.nav {
+  padding: 16px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.brand {
+  font-size: 26px;
+  font-weight: 900;
+  letter-spacing: 4px;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* PAGE CONTENT */
+main {
+  max-width: 1450px;
+  margin: auto;
+  padding: 75px 6% 110px;
+}
+
+.eyebrow {
+  display: inline-block;
+  background: var(--sage);
+  padding: 9px 15px;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--charcoal);
+}
+
+h1 {
+  font-size: clamp(52px, 8vw, 100px);
+  line-height: .95;
+  letter-spacing: -3px;
+  font-weight: 900;
+  margin: 25px 0;
+}
+
+.intro {
+  max-width: 740px;
+  font-size: 19px;
+  line-height: 1.6;
+  margin-bottom: 65px;
+}
+
+/* INFOGRAPHIC GALLERY */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background: var(--paper);
+  border: 2px solid var(--charcoal);
+  overflow: hidden;
+  transition: transform .2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card a {
+  display: block;
+  text-decoration: none;
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  height: 310px;
+  object-fit: contain;
+  background: var(--paper);
+  padding: 12px;
+}
+
+.caption {
+  padding: 22px;
+  border-top: 2px solid var(--charcoal);
+}
+
+.number {
+  display: inline-block;
+  background: var(--coral);
+  padding: 8px 12px;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  color: var(--charcoal);
+}
+
+h2 {
+  font-size: 25px;
+  font-weight: 900;
+  line-height: 1.25;
+  margin: 18px 0 12px;
+}
+
+.hint {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* IMAGE PREVIEW */
+dialog {
+  border: 2px solid var(--charcoal);
+  background: var(--paper);
+  padding: 15px;
+  max-width: 96vw;
+  max-height: 94vh;
+}
+
+dialog::backdrop {
+  background: rgba(0, 0, 0, .8);
+}
+
+dialog img {
+  display: block;
+  max-width: 100%;
+  max-height: 82vh;
+  object-fit: contain;
+  margin: auto;
+}
+
+.close {
+  display: block;
+  margin: 0 0 10px auto;
+  padding: 10px 16px;
+  background: var(--coral);
+  border: 2px solid var(--charcoal);
+  font-weight: 900;
+  cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+  background: var(--charcoal);
+  color: var(--cream);
+  padding: 30px 6%;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-align: left;
+}
+
+/* MOBILE */
+@media (max-width: 850px) {
+  .gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 750px) {
+  .nav-links {
+    display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  main {
+    padding: 45px 5% 70px;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .card img {
+    height: auto;
+    max-height: 480px;
+  }
+
+  h1 {
+    letter-spacing: -2px;
+  }
+}
   </style>
 </head>
 <body>
