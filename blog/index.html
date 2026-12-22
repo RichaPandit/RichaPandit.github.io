@@ -7,9 +7,259 @@
   <title>
    Blog Articles | RICHA PANDIT
   </title>
-  <style>
-   :root{--cream:#ECE5DC;--paper:#F6F0E8;--sage:#9BB5AD;--coral:#E89B8C;--charcoal:#3A3A3A}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--cream);color:var(--charcoal);font-family:Arial,Helvetica,sans-serif}a{color:inherit}nav{padding:16px 6%;display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--charcoal);gap:20px}.logo{font-size:26px;font-weight:900;letter-spacing:4px;text-decoration:none}.nav-links{display:flex;gap:28px;flex-wrap:wrap}.nav-links a{text-decoration:none;font-size:13px;font-weight:800;letter-spacing:1px}main{padding:75px 6% 110px;max-width:1450px;margin:auto}.kicker{display:inline-block;background:var(--sage);padding:9px 15px;font-size:13px;font-weight:900;letter-spacing:2px}h1{font-size:clamp(52px,8vw,100px);line-height:.95;letter-spacing:-3px;margin:25px 0}.intro{max-width:760px;font-size:19px;line-height:1.6;margin:0 0 45px}.section-title{display:inline-block;background:var(--coral);padding:12px 20px;font-size:24px;font-weight:900;margin-bottom:25px}.controls{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:32px}.controls input,.controls select{border:2px solid var(--charcoal);background:var(--paper);color:var(--charcoal);padding:13px 14px;font:inherit;min-height:48px}.controls input{flex:2;min-width:220px}.controls select{flex:1;min-width:170px}.items{border-top:2px solid var(--charcoal)}.item{display:grid;grid-template-columns:190px minmax(0,1fr);gap:38px;padding:34px 0;border-bottom:2px solid var(--charcoal)}.date{font-size:14px;font-weight:900;line-height:1.7;letter-spacing:1px}.badge{display:inline-block;background:var(--sage);padding:9px 12px;font-size:12px;font-weight:900;letter-spacing:1px}.item h2{font-size:clamp(26px,3.5vw,42px);line-height:1.15;margin:18px 0 12px;overflow-wrap:anywhere}.description{font-size:16px;line-height:1.6;max-width:760px}.button{display:inline-block;border:2px solid var(--charcoal);padding:13px 17px;text-decoration:none;font-size:13px;font-weight:900;margin-top:15px}.button:hover,.button:focus-visible{background:var(--charcoal);color:var(--cream)}.muted{font-size:14px}.empty{padding:30px 0}footer{background:var(--charcoal);color:var(--cream);padding:30px 6%;display:flex;justify-content:space-between;font-size:13px;letter-spacing:1px}@media(max-width:750px){.nav-links{gap:12px}.nav-links a{font-size:11px}main{padding:45px 5% 70px}.item{grid-template-columns:1fr;gap:12px}footer{flex-direction:column;gap:10px}}
-  </style>
+ <style>
+  :root {
+    --cream: #ECE5DC;
+    --paper: #F6F0E8;
+    --sage: #9BB5AD;
+    --coral: #E89B8C;
+    --charcoal: #3A3A3A;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  [hidden] {
+    display: none !important;
+  }
+
+  body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--charcoal);
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  a {
+    color: inherit;
+  }
+
+  /* NAVIGATION */
+  nav {
+    padding: 16px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--charcoal);
+    gap: 20px;
+  }
+
+  .logo {
+    font-size: 26px;
+    font-weight: 900;
+    letter-spacing: 4px;
+    text-decoration: none;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 28px;
+    flex-wrap: wrap;
+  }
+
+  .nav-links a {
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+  }
+
+  /* PAGE CONTENT */
+  main {
+    padding: 75px 6% 110px;
+    max-width: 1450px;
+    margin: auto;
+  }
+
+  .kicker {
+    display: inline-block;
+    background: var(--sage);
+    padding: 9px 15px;
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 2px;
+  }
+
+  h1 {
+    font-size: clamp(52px, 8vw, 100px);
+    line-height: .95;
+    letter-spacing: -3px;
+    margin: 25px 0;
+  }
+
+  .intro {
+    max-width: 760px;
+    font-size: 19px;
+    line-height: 1.6;
+    margin: 0 0 45px;
+  }
+
+  .section-title {
+    display: inline-block;
+    background: var(--coral);
+    padding: 12px 20px;
+    font-size: 24px;
+    font-weight: 900;
+    margin-bottom: 25px;
+  }
+
+  /* SEARCH AND FILTER */
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 32px;
+  }
+
+  .controls input,
+  .controls select {
+    border: 2px solid var(--charcoal);
+    background: var(--paper);
+    color: var(--charcoal);
+    padding: 13px 14px;
+    font: inherit;
+    min-height: 48px;
+  }
+
+  .controls input {
+    flex: 2;
+    min-width: 220px;
+  }
+
+  .controls select {
+    flex: 1;
+    min-width: 170px;
+  }
+
+  /* BLOG ARTICLE LIST */
+  .items {
+    border-top: 2px solid var(--charcoal);
+  }
+
+  .item {
+    display: block;
+    padding: 28px 0;
+    border-bottom: 2px solid var(--charcoal);
+  }
+
+  /* TECHNOLOGY BADGE */
+  .badge {
+    display: inline-block;
+    background: var(--sage);
+    padding: 8px 12px;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    vertical-align: middle;
+  }
+
+  /* DATE BESIDE BADGE */
+  .date {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #66615D;
+    letter-spacing: 0;
+    line-height: 1.5;
+    margin: 0 0 0 12px;
+    vertical-align: middle;
+  }
+
+  /* ARTICLE TITLE */
+  .item h2 {
+    font-size: clamp(24px, 2.8vw, 36px);
+    line-height: 1.2;
+    margin: 18px 0 12px;
+    overflow-wrap: anywhere;
+  }
+
+  /* ARTICLE DESCRIPTION */
+  .description {
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 900px;
+    margin: 0 0 12px;
+  }
+
+  /* MEDIUM LINK */
+  .item .button {
+    display: inline-block;
+    border: none;
+    padding: 0;
+    margin-top: 8px;
+    background: transparent;
+    color: var(--charcoal);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    font-size: 13px;
+    font-weight: 900;
+  }
+
+  .item .button:hover,
+  .item .button:focus-visible {
+    background: transparent;
+    color: #9A5949;
+  }
+
+  .muted {
+    font-size: 14px;
+  }
+
+  .empty {
+    padding: 30px 0;
+  }
+
+  /* FOOTER */
+  footer {
+    background: var(--charcoal);
+    color: var(--cream);
+    padding: 30px 6%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    letter-spacing: 1px;
+  }
+
+  /* MOBILE */
+  @media (max-width: 750px) {
+    .nav-links {
+      gap: 12px;
+    }
+
+    .nav-links a {
+      font-size: 11px;
+    }
+
+    main {
+      padding: 45px 5% 70px;
+    }
+
+    .item {
+      padding: 24px 0;
+    }
+
+    .item h2 {
+      font-size: 25px;
+    }
+
+    footer {
+      flex-direction: column;
+      gap: 10px;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .date {
+      margin-left: 8px;
+      font-size: 12px;
+    }
+
+    .badge {
+      font-size: 11px;
+    }
+  }
+</style>
  </head>
  <body>
   <nav>
@@ -74,13 +324,11 @@
    </p>
    <section aria-label="Blog Articles" class="items">
     <article class="item" data-search="💜 how to lose an ai agent in 10 ways ep 01 don’t overspend to impress microsoft foundry how to lose an ai agent in 10 ways" data-topic="Microsoft Foundry">
-     <div class="date">
-      2026-12-19
-     </div>
      <div>
       <span class="badge">
        MICROSOFT FOUNDRY
       </span>
+      <span class="date"> 2026-12-19</span>
       <h2>
        💜 How to Lose an AI Agent in 10 Ways | Ep 01: Don’t Overspend to Impress
       </h2>
@@ -93,13 +341,11 @@
      </div>
     </article>
     <article class="item" data-search="from customer email to dispute decision: building an ai-assisted triage workflow with dataverse prompt columns power platform " data-topic="Power Platform">
-     <div class="date">
-      2026-12-19
-     </div>
      <div>
       <span class="badge">
        POWER PLATFORM
       </span>
+       <span class="date"> 2026-12-19</span>
       <h2>
        From Customer Email to Dispute Decision: Building an AI-Assisted Triage Workflow with Dataverse Prompt Columns
       </h2>
@@ -109,13 +355,11 @@
      </div>
     </article>
     <article class="item" data-search="building a multi-agent solution for three-way invoice matching in dynamics 365 finance &amp; operations copilot studio " data-topic="Copilot Studio">
-     <div class="date">
-      2026-12-05
-     </div>
      <div>
       <span class="badge">
        COPILOT STUDIO
       </span>
+      <span class="date">2026-12-05</span>
       <h2>
        Building a Multi-agent solution for Three-Way Invoice Matching in Dynamics 365 Finance &amp; Operations
       </h2>
@@ -125,13 +369,11 @@
      </div>
     </article>
     <article class="item" data-search="microsoft agent 365: keeping your ai agents in check at runtime, part 2 agent governance agent 365 series" data-topic="Agent Governance">
-     <div class="date">
-      2026-11-30
-     </div>
      <div>
       <span class="badge">
        AGENT GOVERNANCE
       </span>
+      <span class="date">2026-11-30</span>
       <h2>
        Microsoft Agent 365: Keeping Your AI Agents in Check at Runtime, Part 2
       </h2>
@@ -144,13 +386,11 @@
      </div>
     </article>
     <article class="item" data-search="microsoft agent 365: keeping your ai agents in check at runtime, part 1 agent governance agent 365 series" data-topic="Agent Governance">
-     <div class="date">
-      2026-11-29
-     </div>
      <div>
       <span class="badge">
        AGENT GOVERNANCE
       </span>
+      <span class="date">2026-11-29</span>
       <h2>
        Microsoft Agent 365: Keeping Your AI Agents in Check at Runtime, Part 1
       </h2>
@@ -163,13 +403,11 @@
      </div>
     </article>
     <article class="item" data-search="microsoft agent 365: the controls that come after the identity, part 2 agent governance agent 365 series" data-topic="Agent Governance">
-     <div class="date">
-      2026-11-28
-     </div>
      <div>
       <span class="badge">
        AGENT GOVERNANCE
       </span>
+      <span class="date">2026-11-28</span>
       <h2>
        Microsoft Agent 365: The Controls That Come After the Identity, Part 2
       </h2>
@@ -182,13 +420,11 @@
      </div>
     </article>
     <article class="item" data-search="approved for access ≠ allowed to access: access packages vs conditional access agent governance " data-topic="Agent Governance">
-     <div class="date">
-      2026-10-18
-     </div>
      <div>
       <span class="badge">
        AGENT GOVERNANCE
       </span>
+      <span class="date">2026-10-18</span>
       <h2>
        Approved for Access ≠ Allowed to Access: Access Packages vs Conditional Access
       </h2>
@@ -198,13 +434,11 @@
      </div>
     </article>
     <article class="item" data-search="building agentic analytics with microsoft fabric, semantic models, data agents, and copilot studio copilot studio " data-topic="Copilot Studio">
-     <div class="date">
-      2026-08-24
-     </div>
      <div>
       <span class="badge">
        COPILOT STUDIO
       </span>
+      <span class="date">2026-08-24</span>
       <h2>
        Building Agentic Analytics with Microsoft Fabric, Semantic Models, Data Agents, and Copilot Studio
       </h2>
@@ -214,13 +448,11 @@
      </div>
     </article>
     <article class="item" data-search="what 100+ bots taught me about the wrong way to automate finance operations automation " data-topic="Automation">
-     <div class="date">
-      2026-08-04
-     </div>
      <div>
       <span class="badge">
        AUTOMATION
       </span>
+      <span class="date">2026-08-04</span>
       <h2>
        What 100+ Bots Taught Me About the Wrong Way to Automate Finance Operations
       </h2>
@@ -230,13 +462,11 @@
      </div>
     </article>
     <article class="item" data-search="microsoft agent 365: the controls that come after the identity, part 1 agent governance agent 365 series" data-topic="Agent Governance">
-     <div class="date">
-      2026-06-09
-     </div>
      <div>
       <span class="badge">
        AGENT GOVERNANCE
       </span>
+      <span class="date">2026-06-09</span>
       <h2>
        Microsoft Agent 365: The Controls That Come After the Identity, Part 1
       </h2>
@@ -249,13 +479,11 @@
      </div>
     </article>
     <article class="item" data-search="microsoft agent 365: giving your ai companion the identity it deserves agent governance agent 365 series" data-topic="Agent Governance">
-     <div class="date">
-      2026-05-07
-     </div>
      <div>
       <span class="badge">
        AGENT GOVERNANCE
       </span>
+      <span class="date">2026-05-07</span>
       <h2>
        Microsoft Agent 365: Giving Your AI Companion the Identity It Deserves
       </h2>
@@ -268,13 +496,11 @@
      </div>
     </article>
     <article class="item" data-search="you don’t have an ai agent problem, you have an evaluation problem agent governance " data-topic="Agent Governance">
-     <div class="date">
-      2026-04-19
-     </div>
      <div>
       <span class="badge">
        AGENT GOVERNANCE
       </span>
+      <span class="date">2026-04-19</span>
       <h2>
        You Don’t Have an AI Agent Problem, You Have an Evaluation Problem
       </h2>
@@ -284,13 +510,11 @@
      </div>
     </article>
     <article class="item" data-search="modern finance intelligence: mcp meets fabric, rag, and real-world governance copilot studio " data-topic="Copilot Studio">
-     <div class="date">
-      2026-03-29
-     </div>
      <div>
       <span class="badge">
        COPILOT STUDIO
       </span>
+      <span class="date">2026-03-29</span>
       <h2>
        Modern Finance Intelligence: MCP Meets Fabric, RAG, and Real-World Governance
       </h2>
@@ -300,13 +524,11 @@
      </div>
     </article>
     <article class="item" data-search="azure ai search + copilot studio: how to build enterprise-ready agents with document citations copilot studio " data-topic="Copilot Studio">
-     <div class="date">
-      2026-03-08
-     </div>
      <div>
       <span class="badge">
        COPILOT STUDIO
       </span>
+      <span class="date">2026-03-08</span>
       <h2>
        Azure AI Search + Copilot Studio: How to Build Enterprise-Ready Agents with Document Citations
       </h2>
@@ -316,13 +538,11 @@
      </div>
     </article>
     <article class="item" data-search="mcp + workiq in the wild: lessons from building a copilot on azure copilot studio " data-topic="Copilot Studio">
-     <div class="date">
-      2025-12-15
-     </div>
      <div>
       <span class="badge">
        COPILOT STUDIO
       </span>
+      <span class="date">2025-12-15</span>
       <h2>
        MCP + WorkIQ in the Wild: Lessons from building a Copilot on Azure
       </h2>
@@ -332,13 +552,11 @@
      </div>
     </article>
     <article class="item" data-search="power platform + github actions: automating quality and deployment, step-by-step power platform " data-topic="Power Platform">
-     <div class="date">
-      2025-11-13
-     </div>
      <div>
       <span class="badge">
        POWER PLATFORM
       </span>
+      <span class="date">2025-11-13</span>
       <h2>
        Power Platform + GitHub Actions: Automating Quality and Deployment, Step-by-Step
       </h2>
